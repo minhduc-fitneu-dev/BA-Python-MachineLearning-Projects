@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+.env/
+
+# DS artifacts
+*.h5
+*.csv
+*.xlsx
+*.joblib
+*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
